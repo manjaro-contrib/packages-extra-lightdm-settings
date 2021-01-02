@@ -17,7 +17,7 @@ depends=('hicolor-icon-theme'
          'python-xapp')
 makedepends=('desktop-file-utils' 'gettext')
 install=$_add_group.install
-source=("$url/archive/$pkgver.tar.gz"
+source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz"
         "$_add_group.script"
         "$_add_group.service")
 sha256sums=('2c5c2574b04b243f143397b0ffdc4d375f5414ad87cb3371fc142bc89af36606'
