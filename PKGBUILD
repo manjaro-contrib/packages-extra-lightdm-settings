@@ -2,7 +2,7 @@
 # Maintainer: Bernhard Landauer <bernhard[at]manjaro[dot]org>
 
 pkgname=lightdm-settings
-pkgver=1.5.1
+pkgver=1.5.2
 pkgrel=1
 pkgdesc="A configuration tool for the LightDM display manager "
 _add_group=add-autologin-group
@@ -20,7 +20,7 @@ install=$_add_group.install
 source=("$url/archive/$pkgver.tar.gz"
         "$_add_group.script"
         "$_add_group.service")
-sha256sums=('8d9cb1d4bde7522ada05781f5e5acc59e4cc4ce6ff815fcd115b7b91aa398748'
+sha256sums=('2c5c2574b04b243f143397b0ffdc4d375f5414ad87cb3371fc142bc89af36606'
             '8b665387245531d4d25ffee9636a3735667876937238c376d7eece97f7a82c14'
             '2199300cc27b6b407e46206abd181b2be2679d2520ddd183e4a37a3fc691739a')
 
