@@ -1,13 +1,13 @@
-# Maintainer: Helmut Stult <helmut[at]manjaro[dot]org>
 # Maintainer: Bernhard Landauer <bernhard[at]manjaro[dot]org>
+# Contributor: Helmut Stult
 
 pkgname=lightdm-settings
-pkgver=1.5.5
+pkgver=1.5.6
 pkgrel=1
 pkgdesc="A configuration tool for the LightDM display manager "
 _add_group=add-autologin-group
 arch=('any')
-url="https://github.com/linuxmint/${pkgname}"
+url="https://github.com/linuxmint/lightdm-settings"
 license=('GPL3')
 depends=('hicolor-icon-theme'
          'lightdm-slick-greeter'
@@ -16,25 +16,24 @@ depends=('hicolor-icon-theme'
          'python-setproctitle'
          'python-xapp')
 makedepends=('desktop-file-utils' 'gettext')
-install=$_add_group.install
+install="$_add_group.install"
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz"
         "$_add_group.script"
         "$_add_group.service")
-sha256sums=('f333d8e9b2f471da57a1eded24d0c98b615dbe231595069c73598c93275c9e3f'
+sha256sums=('7dc70fc2a8dc5cfae017c8ca188e620dff833ca15b16cbef4c452c77c7e3e2e0'
             '8b665387245531d4d25ffee9636a3735667876937238c376d7eece97f7a82c14'
             '2199300cc27b6b407e46206abd181b2be2679d2520ddd183e4a37a3fc691739a')
 
 build() {
-  cd $pkgname-$pkgver
+  cd "$pkgname-$pkgver"
   make
 }
 
 package() {
-  cd $pkgname-$pkgver
-  cp -r usr $pkgdir
-  
-#install systemd service
-  cd /$srcdir
-  install -Dm755 $_add_group.script $pkgdir/usr/bin/$_add_group
-  install -Dm644 $_add_group.service $pkgdir/etc/systemd/system/$_add_group.service
+  cd "$pkgname-$pkgver"
+  cp -r usr "$pkgdir"
+
+  #install systemd service
+  install -Dm755 "$srcdir/$_add_group.script" "$pkgdir/usr/bin/$_add_group"
+  install -Dm644 "$srcdir/$_add_group.service" "$pkgdir/etc/systemd/system/$_add_group.service"
 }
