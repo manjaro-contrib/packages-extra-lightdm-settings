@@ -3,7 +3,7 @@
 # Contributor: Helmut Stult
 
 pkgname=lightdm-settings
-pkgver=1.6.0
+pkgver=1.6.1
 pkgrel=1
 pkgdesc="A configuration tool for the LightDM display manager "
 arch=('any')
@@ -20,7 +20,7 @@ install='add-autologin-group.install'
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz"
         'add-autologin-group.script'
         'add-autologin-group.service')
-sha256sums=('0812aa3e5e254c0ac86052ba026d5a2e6c0e5aec1e1ce74a7a32ec44ede04335'
+sha256sums=('6e7f112fe1648d25cc027731668137202d2c299e0ee9e2ad359ed37d0a9f39ed'
             '1f9fd7253f69b2c59f7ca247edfd6b3a566ce7e3291f131fc021a8ca10bb2eb5'
             '2199300cc27b6b407e46206abd181b2be2679d2520ddd183e4a37a3fc691739a')
 
