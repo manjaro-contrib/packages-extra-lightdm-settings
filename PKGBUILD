@@ -3,7 +3,7 @@
 # Contributor: Helmut Stult
 
 pkgname=lightdm-settings
-pkgver=1.8.2
+pkgver=2.0.0
 pkgrel=1
 pkgdesc="A configuration tool for the LightDM display manager "
 arch=('any')
@@ -11,7 +11,6 @@ url="https://github.com/linuxmint/lightdm-settings"
 license=('GPL3')
 depends=('hicolor-icon-theme'
          'lightdm-slick-greeter'
-         'lsb-release'
          'polkit'
          'python-gobject'
          'python-setproctitle'
@@ -20,7 +19,7 @@ install='add-autologin-group.install'
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz"
         'add-autologin-group.script'
         'add-autologin-group.service')
-sha256sums=('58d5e9a9cb9cb91f876faaa7a85de247e65bbf25accda1139b3c325623e85509'
+sha256sums=('4c66eff996f6b16629dcc03f80ebd9b10dfbe18d830ba20f673fca39854c1fae'
             '1f9fd7253f69b2c59f7ca247edfd6b3a566ce7e3291f131fc021a8ca10bb2eb5'
             '2199300cc27b6b407e46206abd181b2be2679d2520ddd183e4a37a3fc691739a')
 
