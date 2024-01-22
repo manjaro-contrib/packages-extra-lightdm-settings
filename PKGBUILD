@@ -8,7 +8,7 @@ pkgrel=1
 pkgdesc="A configuration tool for the LightDM display manager "
 arch=('any')
 url="https://github.com/linuxmint/lightdm-settings"
-license=('GPL3')
+license=('GPL-3.0-or-later')
 depends=('hicolor-icon-theme'
          'lightdm-slick-greeter'
          'polkit'
