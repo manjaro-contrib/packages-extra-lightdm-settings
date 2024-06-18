@@ -1,9 +1,9 @@
-# Maintainer: Bernhard Landauer <bernhard[at]manjaro[dot]org>
 # Maintainer: Mark Wagie <mark at manjaro dot org>
+# Contributor: Bernhard Landauer <bernhard[at]manjaro[dot]org>
 # Contributor: Helmut Stult
 
 pkgname=lightdm-settings
-pkgver=2.0.3
+pkgver=2.0.4
 pkgrel=1
 pkgdesc="A configuration tool for the LightDM display manager "
 arch=('any')
@@ -22,7 +22,7 @@ install='add-autologin-group.install'
 source=("$pkgname-$pkgver.tar.gz::$url/archive/$pkgver.tar.gz"
         'add-autologin-group.script'
         'add-autologin-group.service')
-sha256sums=('3f39954a70bd2c14ee7d924c1edd8b0607941ea480193178374fe13b4e74b7d2'
+sha256sums=('c5c9befb0fb2eeea5a196e37cebf236613bdfd53b853649efcc15a993f7232b4'
             '1f9fd7253f69b2c59f7ca247edfd6b3a566ce7e3291f131fc021a8ca10bb2eb5'
             '2199300cc27b6b407e46206abd181b2be2679d2520ddd183e4a37a3fc691739a')
 
